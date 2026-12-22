@@ -1,6 +1,6 @@
 # diffprompt
 
-[![CI](https://github.com/RudraDudhat2509/diffprompt/actions/workflows/ci.yml/badge.svg)](https://github.com/RudraDudhat2509/diffprompt/actions/workflows/ci.yml)
+[![CI](https://github.com/dkumar-ai/diffprompt/actions/workflows/ci.yml/badge.svg)](https://github.com/dkumar-ai/diffprompt/actions/workflows/ci.yml)
 
 > git diff for your prompt's behavior
 
@@ -312,7 +312,7 @@ Python 3.10+ · sentence-transformers · HDBSCAN · UMAP · httpx · Click · Ri
 Issues and PRs welcome.
 
 ```bash
-git clone https://github.com/RudraDudhat2509/diffprompt
+git clone https://github.com/dkumar-ai/diffprompt
 cd diffprompt
 pip install -e ".[dev]"
 pytest tests/ -v
